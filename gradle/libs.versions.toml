@@ -10,7 +10,7 @@ org-jetbrains-dokka = "2.2.0"
 vanniktech-maven-publish = "0.36.0"
 
 [libraries]
-androidx-activity-ktx = "androidx.activity:activity-ktx:1.13.0"
+androidx-activity-ktx = "androidx.activity:activity-ktx:1.13.1"
 androidx-appcompat-resources = "androidx.appcompat:appcompat-resources:1.7.1"
 androidx-arch-core-runtime = "androidx.arch.core:core-runtime:2.2.0"
 androidx-core-ktx = "androidx.core:core-ktx:1.18.0"
